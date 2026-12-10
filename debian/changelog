@@ -1,6 +1,8 @@
 mate-control-center (1.29.1+git20261130.t1796066772.ba91b10e-1menta2) unstable; urgency=medium
 
   * Add the night light capplet from upstream pull request 848.
+  * Replace the C panel properties capplet (PR 845) with its Vala rewrite
+    (KeremSoke/mate-control-center, branch panel-vala).
   * Build-Depend on valac; require the mate-settings-daemon that has the colour plugin.
 
  -- Menta Linux <packages@menta-linux.invalid>  Thu, 10 Dec 2026 00:40:00 +0000

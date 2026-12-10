@@ -1333,18 +1333,10 @@ index 00000000..c8e8fe74
 +  </gresource>
 +</gresources>
 diff --git a/configure.ac b/configure.ac
-index 744d724d..9b4ecaa6 100644
+index 45a3ca7e..96b43bd1 100644
 --- a/configure.ac
 +++ b/configure.ac
-@@ -15,6 +15,7 @@ MATE_MAINTAINER_MODE_DEFINES
- 
- AC_PROG_CC
- AM_PROG_CC_C_O
-+AM_PROG_VALAC([0.40])
- AC_STDC_HEADERS
- AM_PROG_LIBTOOL
- AC_PATH_PROG([GLA11Y], [gla11y], [true])
-@@ -318,6 +319,7 @@ capplets/keyboard/Makefile
+@@ -320,6 +320,7 @@ capplets/keyboard/Makefile
  capplets/mouse/Makefile
  capplets/system-info/Makefile
  capplets/network/Makefile
@@ -1353,7 +1345,7 @@ index 744d724d..9b4ecaa6 100644
  capplets/time-admin/src/Makefile
  capplets/time-admin/data/Makefile
 diff --git a/po/POTFILES.in b/po/POTFILES.in
-index 5d79d488..21b2ca2b 100644
+index cbc0785f..d260b592 100644
 --- a/po/POTFILES.in
 +++ b/po/POTFILES.in
 @@ -63,6 +63,9 @@ capplets/keyboard/mate-keyboard.desktop.in
